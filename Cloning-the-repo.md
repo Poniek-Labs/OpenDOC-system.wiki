@@ -1,0 +1,1 @@
+# How to clone the repo to your project folder
