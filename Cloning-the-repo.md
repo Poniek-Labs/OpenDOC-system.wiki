@@ -16,7 +16,7 @@ git clone https://github.com/Poniek-Labs/OpenDOC-system/
 
 ## Clone to a specific path
 
-### On Linux
+### On Linux / Unix Systems
 ``` Bash
 git clone https://github.com/Poniek-Labs/OpenDOC-system/ ~/<folder>/<folder>
 ```
